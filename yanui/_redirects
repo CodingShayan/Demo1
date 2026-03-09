@@ -1,0 +1,2 @@
+# Redirect root to subfolder
+/ /demo-plumbing/index.html 301
