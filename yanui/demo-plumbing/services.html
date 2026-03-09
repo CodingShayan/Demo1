@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Edison Plumbing Pros</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .page-header {
+            background-color: var(--primary-navy);
+            color: var(--white);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .services-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+            padding-bottom: 80px;
+        }
+
+        .service-item {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 30px;
+            box-shadow: var(--shadow);
+            border-left: 5px solid var(--accent-red);
+        }
+
+        .service-item i {
+            font-size: 2.5rem;
+            color: var(--primary-navy);
+            margin-bottom: 15px;
+        }
+
+        .service-item h3 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            color: var(--primary-navy);
+        }
+
+        .service-item p {
+            margin-bottom: 15px;
+        }
+
+        .service-benefit {
+            font-weight: bold;
+            color: var(--accent-red);
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-wrench"></i> Edison Plumbing <span>Pros</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="testimonials.html">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Sidebar -->
+    <nav class="mobile-nav">
+        <button class="close-menu"><i class="fa-solid fa-xmark"></i></button>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="testimonials.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Expert Plumbing Services in Middlesex County</h1>
+            <p>Residential & Commercial Plumbing Solutions. Transparent Pricing.</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="services-list">
+
+            <div class="service-item">
+                <i class="fa-solid fa-sink"></i>
+                <h3>Drain Cleaning</h3>
+                <p>Professional hydro-jetting and snaking to clear the toughest blockages in sinks, tubs, and main
+                    lines.</p>
+                <div class="service-benefit"><i class="fa-solid fa-check"></i> Benefit: Prevents recurring backups and
+                    foul odors.</div>
+            </div>
+
+            <div class="service-item">
+                <i class="fa-solid fa-fire-burner"></i>
+                <h3>Water Heater Installation & Repair</h3>
+                <p>Repair of traditional tank heaters and upgrade installations for high-efficiency tankless water
+                    heaters.</p>
+                <div class="service-benefit"><i class="fa-solid fa-check"></i> Benefit: Endless hot water and lower
+                    energy bills.</div>
+            </div>
+
+            <div class="service-item">
+                <i class="fa-solid fa-magnifying-glass-location"></i>
+                <h3>Leak Detection & Repair</h3>
+                <p>Advanced non-invasive technology to locate hidden leaks behind walls, under slabs, or in the yard.
+                </p>
+                <div class="service-benefit"><i class="fa-solid fa-check"></i> Benefit: Saves your home from expensive
+                    water damage and mold.</div>
+            </div>
+
+            <div class="service-item">
+                <i class="fa-solid fa-road-spikes"></i>
+                <h3>Sewer Line Services</h3>
+                <p>Comprehensive camera inspections, excavation, and trenchless repair for broken or root-infiltrated
+                    sewer mains.</p>
+                <div class="service-benefit"><i class="fa-solid fa-check"></i> Benefit: Restores full proper drainage to
+                    the municipal line.</div>
+            </div>
+
+            <div class="service-item">
+                <i class="fa-solid fa-house-flood-water"></i>
+                <h3>Sump Pump Installation</h3>
+                <p>Protect your basement with reliable primary and battery-backup sump pump systems.</p>
+                <div class="service-benefit"><i class="fa-solid fa-check"></i> Benefit: Total peace of mind during heavy
+                    New Jersey rainstorms.</div>
+            </div>
+
+            <div class="service-item">
+                <i class="fa-solid fa-pipe-valve"></i>
+                <h3>Pipe Relining & Replacement</h3>
+                <p>Upgrading old galvanized or cast iron pipes to modern PEX or copper piping networks.</p>
+                <div class="service-benefit"><i class="fa-solid fa-check"></i> Benefit: Better water pressure, cleaner
+                    water, and zero corrosion.</div>
+            </div>
+
+            <div class="service-item">
+                <i class="fa-solid fa-truck-fast"></i>
+                <h3>Emergency Plumbing</h3>
+                <p>24/7 rapid response for burst pipes, overflowing toilets, and total loss of water pressure.</p>
+                <div class="service-benefit"><i class="fa-solid fa-check"></i> Benefit: We arrive fast so your emergency
+                    doesn't become a disaster.</div>
+            </div>
+
+            <div class="service-item">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+                <h3>General Fixture Repairs</h3>
+                <p>Fixing running toilets, dripping faucets, garbage disposals, and installing new kitchen or bath
+                    fixtures.</p>
+                <div class="service-benefit"><i class="fa-solid fa-check"></i> Benefit: Keeps your home running smoothly
+                    and stops annoying drips.</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- CTA Strip -->
+    <section
+        style="background-color: var(--bg-light); padding: 50px 0; text-align: center; border-top: 1px solid #ddd;">
+        <div class="container">
+            <h2 style="color: var(--primary-navy); margin-bottom: 20px;">Need a service not listed here?</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 30px;">Call us now. If water runs through it, we can fix it.</p>
+            <a href="tel:9085550123" class="btn btn-primary btn-massive">
+                Call Now: 908-555-0123
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <strong>Edison Plumbing Pros</strong><br>
+                Serving Edison, Metuchen, Piscataway & All Middlesex County, NJ<br>
+                Emergency Service Available 24/7
+            </div>
+            <div style="margin: 20px 0;">
+                <a href="tel:9085550123" class="btn btn-primary" style="font-size: 1.2rem; padding: 10px 25px;">
+                    <i class="fa-solid fa-phone"></i> 908-555-0123
+                </a>
+            </div>
+            <div class="footer-bottom">
+                Copyright &copy; 2026 Edison Plumbing Pros | All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

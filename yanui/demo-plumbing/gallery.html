@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Work | Edison Plumbing Pros</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .page-header {
+            background-color: var(--primary-navy);
+            color: var(--white);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            padding: 60px 0;
+        }
+
+        .gallery-item {
+            background: var(--white);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            border: 1px solid #eaeaea;
+        }
+
+        .before-after-container {
+            display: flex;
+        }
+
+        .before-after-container>div {
+            flex: 1;
+            position: relative;
+        }
+
+        .before-after-container img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .label {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            padding: 5px 10px;
+            color: white;
+            font-weight: bold;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+
+        .label-before {
+            background-color: rgba(220, 20, 60, 0.8);
+        }
+
+        .label-after {
+            background-color: rgba(40, 167, 69, 0.8);
+        }
+
+        .gallery-info {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .gallery-info h3 {
+            color: var(--primary-navy);
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+
+        @media (max-width: 768px) {
+            .before-after-container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-wrench"></i> Edison Plumbing <span>Pros</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="testimonials.html">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Sidebar -->
+    <nav class="mobile-nav">
+        <button class="close-menu"><i class="fa-solid fa-xmark"></i></button>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="testimonials.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Before & After Gallery</h1>
+            <p>Real results from jobs across Middlesex County.</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="gallery-grid">
+
+            <!-- Burst Pipe Job -->
+            <div class="gallery-item">
+                <div class="before-after-container">
+                    <div>
+                        <span class="label label-before">Before</span>
+                        <img src="assets/burst_before.png" alt="Burst Pipe emergency leaking in basement">
+                    </div>
+                    <div>
+                        <span class="label label-after">After</span>
+                        <img src="assets/burst_after.png" alt="Newly installed PVC pipes stopping the leak">
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <h3>Emergency Burst Pipe Repair</h3>
+                    <p>2 AM call in Metuchen, NJ. Secured the main line, replaced the fractured PVC section, and fully
+                        restored pressure.</p>
+                </div>
+            </div>
+
+            <!-- Water Heater Job -->
+            <div class="gallery-item">
+                <div class="before-after-container">
+                    <div>
+                        <span class="label label-before">Before</span>
+                        <img src="assets/heater_before.png" alt="Old rusty water heater leaking from bottom">
+                    </div>
+                    <div>
+                        <span class="label label-after">After</span>
+                        <img src="assets/heater_after.png" alt="Brand new white water heater installed clean">
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <h3>Water Heater Replacement</h3>
+                    <p>Replaced a failing 15-year-old hot water heater in Edison with a new high-efficiency 50-gallon
+                        Rheem unit.</p>
+                </div>
+            </div>
+
+            <!-- Flooded Basement / Sump Pump -->
+            <div class="gallery-item">
+                <div class="before-after-container">
+                    <div>
+                        <span class="label label-before">Before</span>
+                        <img src="./assets/flood_before.png" alt="Flooded basement due to failed sump pump">
+                        <!-- Fallback placeholder due to gen limit -->
+                    </div>
+                    <div>
+                        <span class="label label-after">After</span>
+                        <img src="./assets/flood_after.png" alt="Dry basement with new sump pump system">
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <h3>Sump Pump Failure & Backup Install</h3>
+                    <p>Cleared standing water in Piscataway and installed a new primary pump with a reliable battery
+                        backup system.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <strong>Edison Plumbing Pros</strong><br>
+                Serving Edison, Metuchen, Piscataway & All Middlesex County, NJ<br>
+                Emergency Service Available 24/7
+            </div>
+            <div style="margin: 20px 0;">
+                <a href="tel:9085550123" class="btn btn-primary" style="font-size: 1.2rem; padding: 10px 25px;">
+                    <i class="fa-solid fa-phone"></i> 908-555-0123
+                </a>
+            </div>
+            <div class="footer-bottom">
+                Copyright &copy; 2026 Edison Plumbing Pros | All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

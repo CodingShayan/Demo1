@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Reviews | Edison Plumbing Pros</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .page-header {
+            background-color: var(--primary-navy);
+            color: var(--white);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            padding: 60px 0;
+        }
+
+        .review-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            border-top: 4px solid #f39c12;
+            /* Gold for stars */
+            position: relative;
+        }
+
+        .stars {
+            color: #f39c12;
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+        }
+
+        .review-text {
+            font-size: 1.1rem;
+            font-style: italic;
+            margin-bottom: 20px;
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .review-author {
+            font-weight: 700;
+            color: var(--primary-navy);
+        }
+
+        .review-location {
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        .quote-icon {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 2rem;
+            color: #eee;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-wrench"></i> Edison Plumbing <span>Pros</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="testimonials.html" class="active">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Sidebar -->
+    <nav class="mobile-nav">
+        <button class="close-menu"><i class="fa-solid fa-xmark"></i></button>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="testimonials.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Customer Reviews</h1>
+            <p>Don't just take our word for it. Here is what your neighbors are saying.</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="reviews-grid">
+
+            <!-- Review 1 -->
+            <div class="review-card">
+                <i class="fa-solid fa-quote-right quote-icon"></i>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text">"Saved me at 3am with a burst pipe – professional and fast! I panicked when the
+                    basement started flooding, but Edison Plumbing Pros was here in 30 minutes to shut off the main and
+                    fix the break."</p>
+                <div class="review-author">John D.</div>
+                <div class="review-location">Edison, NJ</div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="review-card">
+                <i class="fa-solid fa-quote-right quote-icon"></i>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text">"New water heater same-day install, no mess. The old one was leaking everywhere.
+                    They hauled away the 50-gallon tank, installed a new Rheem unit, and left my basement cleaner than
+                    they found it."</p>
+                <div class="review-author">Maria S.</div>
+                <div class="review-location">Metuchen, NJ</div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="review-card">
+                <i class="fa-solid fa-quote-right quote-icon"></i>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text">"Finally a plumber who shows up on time. Upfront pricing before doing any work,
+                    totally professional in uniform, and diagnosed our tricky main sewer clog within minutes."</p>
+                <div class="review-author">Mike P.</div>
+                <div class="review-location">Piscataway, NJ</div>
+            </div>
+
+            <!-- Review 4 -->
+            <div class="review-card">
+                <i class="fa-solid fa-quote-right quote-icon"></i>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text">"Fixed my sewer line – no digging nightmare. Another company wanted to destroy my
+                    driveway. These guys found a way to hydro-jet and repair from the access port. Honest guys."</p>
+                <div class="review-author">Sarah K.</div>
+                <div class="review-location">Edison, NJ</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <strong>Edison Plumbing Pros</strong><br>
+                Serving Edison, Metuchen, Piscataway & All Middlesex County, NJ<br>
+                Emergency Service Available 24/7
+            </div>
+            <div style="margin: 20px 0;">
+                <a href="tel:9085550123" class="btn btn-primary" style="font-size: 1.2rem; padding: 10px 25px;">
+                    <i class="fa-solid fa-phone"></i> 908-555-0123
+                </a>
+            </div>
+            <div class="footer-bottom">
+                Copyright &copy; 2026 Edison Plumbing Pros | All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
